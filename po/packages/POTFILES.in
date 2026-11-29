@@ -151,7 +151,6 @@ gnu/packages/file.scm
 gnu/packages/finance.scm
 gnu/packages/firmware.scm
 gnu/packages/flashing-tools.scm
-gnu/packages/flex.scm
 gnu/packages/fltk.scm
 gnu/packages/fonts.scm
 gnu/packages/fontutils.scm
