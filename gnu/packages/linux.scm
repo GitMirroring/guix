@@ -594,7 +594,7 @@ GEXP)."
     (sha256 hash)))
 
 ;; The current "mainline" kernel.
-(define-public linux-libre-7.3-version "7.3.9")
+(define-public linux-libre-7.3-version "7.3.10")
 (define-public linux-libre-7.3-gnu-revision "gnu")
 (define deblob-scripts-7.3
   (linux-libre-deblob-scripts
@@ -604,7 +604,7 @@ GEXP)."
    (base32 "11hrv0q1xjl9n6a6x3wsrqzq22bky9ik25xdlyvm61qrmhqa70ns")))
 (define-public linux-libre-7.3-pristine-source
   (let ((version linux-libre-7.3-version)
-        (hash (base32 "1bilrifim72hz5ilsydi8xfvy3q6c0bmwmz4zs2zxp38zapkckhb")))
+        (hash (base32 "189h22bd8xph6iqr2ds9d74m2xaf3jknjarpiywpgwvkfmxfkl22")))
    (make-linux-libre-source version
                             (%upstream-linux-source version hash)
                             deblob-scripts-7.3)))
